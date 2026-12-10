@@ -268,3 +268,24 @@
 [submodule "submodules/Pure.RelationalSchema.Storage.PostgreSQL.Destruction"]
 	path = Pure.RelationalSchema.Storage.PostgreSQL.Destruction
 	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PostgreSQL.Destruction.git
+[submodule "submodules/Pure.RelationalSchema.Storage.PostgreSQL.Updating"]
+	path = Pure.RelationalSchema.Storage.PostgreSQL.Updating
+	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PostgreSQL.Updating.git
+[submodule "submodules/Pure.RelationalSchema.Storage.PostgreSQL.Upserting"]
+	path = Pure.RelationalSchema.Storage.PostgreSQL.Upserting
+	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PostgreSQL.Upserting.git
+[submodule "submodules/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions"]
+	path = Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions
+	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions.git
+[submodule "submodules/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions.Serialization"]
+	path = Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions.Serialization
+	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions.Serialization.git
+[submodule "submodules/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions.OpenAPI.Schema"]
+	path = Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions.OpenAPI.Schema
+	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.Abstractions.OpenAPI.Schema.git
+[submodule "submodules/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters"]
+	path = Pure.RelationalSchema.Storage.PureQL.Projection.Parameters
+	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PureQL.Projection.Parameters.git
+[submodule "submodules/Pure.RelationalSchema.Storage.PureQL.Projection.PostgreSQL"]
+	path = Pure.RelationalSchema.Storage.PureQL.Projection.PostgreSQL
+	url = https://github.com/kudima03/Pure.RelationalSchema.Storage.PureQL.Projection.PostgreSQL.git
