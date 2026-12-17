@@ -187,4 +187,4 @@ git submodule update --init --recursive
 
 ---
 
-*86 repositories · updated automatically via git submodules*
+*97 repositories · included as git submodules*
